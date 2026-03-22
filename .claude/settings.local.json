@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:peak.1902.studio)",
+      "WebFetch(domain:statamic.com)",
+      "WebSearch",
+      "Bash(brew install:*)",
+      "Bash(yarn -v)",
+      "Bash(brew unlink:*)",
+      "Bash(brew link:*)",
+      "Bash(php:*)",
+      "Bash(export PATH=\"/opt/homebrew/opt/php@8.3/bin:/opt/homebrew/opt/php@8.3/sbin:$PATH\")",
+      "Bash(composer global:*)",
+      "Bash(export PATH=\"/Users/fabiopereira/.composer/vendor/bin:/opt/homebrew/opt/php@8.3/bin:/opt/homebrew/opt/php@8.3/sbin:$PATH\")",
+      "Read(//Users/fabiopereira/Documents/**)",
+      "Bash(composer create-project:*)",
+      "Bash(gh auth:*)",
+      "Bash(composer config:*)",
+      "Bash(# Move the logo and .claude dir out temporarily, then swap directories\ncp /Users/fabiopereira/Documents/blog-pocket-guide-azores/logo-white.png /tmp/logo-white.png && cp -r /Users/fabiopereira/Documents/blog-pocket-guide-azores/.claude /tmp/.claude-backup 2>&1)",
+      "Bash(pecl install:*)",
+      "Bash(yarn install:*)",
+      "Bash(yarn build:*)",
+      "Bash(git init:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)"
+    ]
+  }
+}
